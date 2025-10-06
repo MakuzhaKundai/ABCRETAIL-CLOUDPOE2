@@ -1,0 +1,179 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model POE2.ViewModels.OrderCreateViewModel
+
+@{
+    ViewData["Title"] = "Create Order";
+}
+
+<div class="container mt-4">
+    <h2>@ViewData["Title"]</h2>
+    <hr />
+
+    <div class="row">
+        <div class="col-md-8">
+            <form asp-action="Create" id="orderForm">
+                <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="CustomerId" class="form-label"></label>
+                    <select asp-for="CustomerId" class="form-control"
+                            asp-items="@(new SelectList(Model.Customers, "CustomerId", "Name"))">
+                        <option value="">-- Select Customer --</option>
+                    </select>
+                    <span asp-validation-for="CustomerId" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="ProductId" class="form-label"></label>
+                    <select asp-for="ProductId" class="form-control" id="productSelect"
+                            asp-items="@(new SelectList(Model.Products, "ProductId", "ProductName"))">
+                        <option value="">-- Select Product --</option>
+                    </select>
+                    <span asp-validation-for="ProductId" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="Quantity" class="form-label"></label>
+                    <input asp-for="Quantity" class="form-control" id="quantityInput" type="number" min="1" value="1" />
+                    <span asp-validation-for="Quantity" class="text-danger"></span>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label class="form-label">Unit Price</label>
+                    <input type="text" class="form-control" id="unitPrice" readonly value="$0.00" />
+                </div>
+
+                <div class="form-group mb-3">
+                    <label class="form-label">Total Price</label>
+                    <input type="text" class="form-control" id="totalPrice" readonly value="$0.00" />
+                </div>
+
+                <div class="form-group">
+                    <button type="submit" class="btn btn-primary" id="submitButton">Create Order</button>
+                    <a asp-action="Index" class="btn btn-secondary ms-2">Back to List</a>
+                </div>
+            </form>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <h5>Order Summary</h5>
+                </div>
+                <div class="card-body">
+                    <div id="selectedProductInfo" class="text-muted">Select a product to see details</div>
+                    <div id="stockInfo" class="mt-2 text-info"></div>
+                    <div id="priceCalculation" class="mt-2 font-weight-bold"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+    <script>
+        $(document).ready(function() {
+            // Store current product price
+            let currentProductPrice = 0;
+            let currentStock = 0;
+
+            // Update product info when selection changes
+            $('#productSelect').change(function() {
+                var productId = $(this).val();
+                if (productId) {
+                    // Show loading state
+                    $('#selectedProductInfo').html('Loading product info...');
+                    $('#stockInfo').html('');
+                    $('#priceCalculation').html('');
+
+                    $.getJSON('/Order/GetProductInfo', { id: productId })
+                        .done(function(response) {
+                            if (response.success) {
+                                currentProductPrice = response.price;
+                                currentStock = response.stock;
+
+                                $('#unitPrice').val('$' + response.price.toFixed(2));
+                                calculateTotal();
+
+                                $('#selectedProductInfo').html(
+                                    `<strong>${response.productName}</strong><br>${response.description}`
+                                );
+                                $('#stockInfo').html(`Available stock: ${response.stock}`);
+
+                                // Update quantity validation
+                                $('#quantityInput').attr('max', response.stock);
+                                if ($('#quantityInput').val() > response.stock) {
+                                    $('#quantityInput').val(response.stock);
+                                    calculateTotal();
+                                }
+                            } else {
+                                $('#selectedProductInfo').html('Error: ' + response.message);
+                                $('#unitPrice').val('$0.00');
+                                $('#totalPrice').val('$0.00');
+                            }
+                        })
+                        .fail(function() {
+                            $('#selectedProductInfo').html('Error loading product information');
+                            $('#unitPrice').val('$0.00');
+                            $('#totalPrice').val('$0.00');
+                        });
+                } else {
+                    resetProductInfo();
+                }
+            });
+
+            // Calculate total when quantity changes
+            $('#quantityInput').on('input', function() {
+                calculateTotal();
+
+                // Validate stock
+                const quantity = parseInt($(this).val()) || 0;
+                if (quantity > currentStock) {
+                    $(this).addClass('is-invalid');
+                    $('#stockInfo').html(`<span class="text-danger">Only ${currentStock} available!</span>`);
+                } else {
+                    $(this).removeClass('is-invalid');
+                    $('#stockInfo').html(`Available stock: ${currentStock}`);
+                }
+            });
+
+            // Form submission validation
+            $('#orderForm').on('submit', function() {
+                const quantity = parseInt($('#quantityInput').val()) || 0;
+                if (quantity > currentStock) {
+                    alert(`Cannot order ${quantity} items. Only ${currentStock} available in stock.`);
+                    return false;
+                }
+                return true;
+            });
+
+            function calculateTotal() {
+                const quantity = parseInt($('#quantityInput').val()) || 0;
+                const total = quantity * currentProductPrice;
+                $('#totalPrice').val('$' + total.toFixed(2));
+                $('#priceCalculation').html(
+                    `${quantity} × $${currentProductPrice.toFixed(2)} = <strong>$${total.toFixed(2)}</strong>`
+                );
+            }
+
+            function resetProductInfo() {
+                currentProductPrice = 0;
+                currentStock = 0;
+                $('#unitPrice').val('$0.00');
+                $('#totalPrice').val('$0.00');
+                $('#selectedProductInfo').html('Select a product to see details');
+                $('#stockInfo').html('');
+                $('#priceCalculation').html('');
+                $('#quantityInput').removeAttr('max');
+            }
+        });
+    </script>
+}

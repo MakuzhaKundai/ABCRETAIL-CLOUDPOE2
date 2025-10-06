@@ -1,0 +1,394 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\models\\viewmodels\\ordercreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|solutionrelative:models\\viewmodels\\ordercreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2850FE9-BC31-47C8-BC05-B8653DC30B43}|ABCRetailers.Function\\ABCRetailers.Function.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\abcretailers.function\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2850FE9-BC31-47C8-BC05-B8653DC30B43}|ABCRetailers.Function\\ABCRetailers.Function.csproj|solutionrelative:abcretailers.function\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2850FE9-BC31-47C8-BC05-B8653DC30B43}|ABCRetailers.Function\\ABCRetailers.Function.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\abcretailers.function\\functions\\productsfunctions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2850FE9-BC31-47C8-BC05-B8653DC30B43}|ABCRetailers.Function\\ABCRetailers.Function.csproj|solutionrelative:abcretailers.function\\functions\\productsfunctions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2850FE9-BC31-47C8-BC05-B8653DC30B43}|ABCRetailers.Function\\ABCRetailers.Function.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\abcretailers.function\\functions\\ordersfunctions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2850FE9-BC31-47C8-BC05-B8653DC30B43}|ABCRetailers.Function\\ABCRetailers.Function.csproj|solutionrelative:abcretailers.function\\functions\\ordersfunctions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2850FE9-BC31-47C8-BC05-B8653DC30B43}|ABCRetailers.Function\\ABCRetailers.Function.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\abcretailers.function\\functions\\blobfunctions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2850FE9-BC31-47C8-BC05-B8653DC30B43}|ABCRetailers.Function\\ABCRetailers.Function.csproj|solutionrelative:abcretailers.function\\functions\\blobfunctions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2850FE9-BC31-47C8-BC05-B8653DC30B43}|ABCRetailers.Function\\ABCRetailers.Function.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\abcretailers.function\\helpers\\multiparthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2850FE9-BC31-47C8-BC05-B8653DC30B43}|ABCRetailers.Function\\ABCRetailers.Function.csproj|solutionrelative:abcretailers.function\\helpers\\multiparthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2850FE9-BC31-47C8-BC05-B8653DC30B43}|ABCRetailers.Function\\ABCRetailers.Function.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\abcretailers.function\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C2850FE9-BC31-47C8-BC05-B8653DC30B43}|ABCRetailers.Function\\ABCRetailers.Function.csproj|solutionrelative:abcretailers.function\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|solutionrelative:controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\service\\iazurestorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|solutionrelative:service\\iazurestorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|solutionrelative:controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|solutionrelative:views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|solutionrelative:models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\models\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|solutionrelative:models\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|solutionrelative:views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|solutionrelative:controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|c:\\users\\makuz\\onedrive\\desktop\\abcretail-cloudpoe1-main\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08C955EB-D4B6-43C0-AA88-56D5805EFF81}|POE2.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\ABCRetailers.Function\\Program.cs",
+              "RelativeDocumentMoniker": "ABCRetailers.Function\\Program.cs",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\ABCRetailers.Function\\Program.cs",
+              "RelativeToolTip": "ABCRetailers.Function\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T14:19:49.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsFunctions.cs",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\ABCRetailers.Function\\Functions\\ProductsFunctions.cs",
+              "RelativeDocumentMoniker": "ABCRetailers.Function\\Functions\\ProductsFunctions.cs",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\ABCRetailers.Function\\Functions\\ProductsFunctions.cs",
+              "RelativeToolTip": "ABCRetailers.Function\\Functions\\ProductsFunctions.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAASwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T14:13:15.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BlobFunctions.cs",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\ABCRetailers.Function\\Functions\\BlobFunctions.cs",
+              "RelativeDocumentMoniker": "ABCRetailers.Function\\Functions\\BlobFunctions.cs",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\ABCRetailers.Function\\Functions\\BlobFunctions.cs",
+              "RelativeToolTip": "ABCRetailers.Function\\Functions\\BlobFunctions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T14:13:04.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrdersFunctions.cs",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\ABCRetailers.Function\\Functions\\OrdersFunctions.cs",
+              "RelativeDocumentMoniker": "ABCRetailers.Function\\Functions\\OrdersFunctions.cs",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\ABCRetailers.Function\\Functions\\OrdersFunctions.cs",
+              "RelativeToolTip": "ABCRetailers.Function\\Functions\\OrdersFunctions.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAwwA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T14:10:13.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderCreateViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Models\\ViewModels\\OrderCreateViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\OrderCreateViewModel.cs",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Models\\ViewModels\\OrderCreateViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\OrderCreateViewModel.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T18:54:34.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MultipartHelper.cs",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\ABCRetailers.Function\\Helpers\\MultipartHelper.cs",
+              "RelativeDocumentMoniker": "ABCRetailers.Function\\Helpers\\MultipartHelper.cs",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\ABCRetailers.Function\\Helpers\\MultipartHelper.cs",
+              "RelativeToolTip": "ABCRetailers.Function\\Helpers\\MultipartHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T14:06:58.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "local.settings.json",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\ABCRetailers.Function\\local.settings.json",
+              "RelativeDocumentMoniker": "ABCRetailers.Function\\local.settings.json",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\ABCRetailers.Function\\local.settings.json",
+              "RelativeToolTip": "ABCRetailers.Function\\local.settings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAADYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-06T14:05:00.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwAkAAADQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-06T13:58:36.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAvwLIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T18:49:16.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IAzureStorageService.cs",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Service\\IAzureStorageService.cs",
+              "RelativeDocumentMoniker": "Service\\IAzureStorageService.cs",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Service\\IAzureStorageService.cs",
+              "RelativeToolTip": "Service\\IAzureStorageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAnwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T09:41:51.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Controllers\\OrderController.cs",
+              "ViewState": "AgIAAOEAAAAAAAAAAAAlwAABAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T07:27:42.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T12:49:30.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UploadController.cs",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Controllers\\UploadController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UploadController.cs",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Controllers\\UploadController.cs",
+              "RelativeToolTip": "Controllers\\UploadController.cs",
+              "ViewState": "AgIAABgAAAAAAQAAAADyvyEAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T12:49:39.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Views\\Order\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Order\\Create.cshtml",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Views\\Order\\Create.cshtml",
+              "RelativeToolTip": "Views\\Order\\Create.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAArwLIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T18:53:46.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T12:49:05.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T12:49:08.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HomeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Models\\ViewModels\\HomeViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\HomeViewModel.cs",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Models\\ViewModels\\HomeViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\HomeViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T12:50:21.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAAAkAAAAQzczMzIwiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T12:50:34.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "customer.cs",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Models\\customer.cs",
+              "RelativeDocumentMoniker": "Models\\customer.cs",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Models\\customer.cs",
+              "RelativeToolTip": "Models\\customer.cs",
+              "ViewState": "AgIAAAoAAABQMzMzMxM9wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T12:43:27.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T12:49:02.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAtwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T12:44:27.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\makuz\\OneDrive\\Desktop\\ABCRETAIL-CLOUDPOE1-main\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA7wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T12:44:00.881Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
